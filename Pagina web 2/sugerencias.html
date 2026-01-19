@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sugerencias - Accesibilidad Web</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="styles-bootstrap.css">
+</head>
+<body>
+    <!-- Enlace para saltar navegación -->
+    <a href="#main-content" class="visually-hidden-focusable">Saltar al contenido principal</a>
+    
+    <!-- Navbar de Bootstrap -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <i class="fas fa-universal-access me-2 fs-4"></i>
+                <span class="fw-bold">Accesibilidad Web</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center" href="index.html">
+                            <i class="fas fa-home me-1"></i> Inicio
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center" href="que-es.html">
+                            <i class="fas fa-question-circle me-1"></i> ¿Qué es?
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center" href="importancia.html">
+                            <i class="fas fa-chart-line me-1"></i> Importancia
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center" href="practicas.html">
+                            <i class="fas fa-check-circle me-1"></i> Buenas Prácticas
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active d-flex align-items-center" href="sugerencias.html">
+                            <i class="fas fa-comments me-1"></i> Sugerencias
+                        </a>
+                    </li>
+                </ul>
+                
+                <button id="themeToggle" class="btn btn-outline-light ms-lg-3" aria-label="Alternar tema">
+                    <i id="themeIcon" class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="container py-5">
+        <!-- Título principal -->
+        <div class="row mb-5">
+            <div class="col-12 text-center">
+                <h1 class="display-4 fw-bold text-primary mb-3">Envía tu Sugerencia</h1>
+                <p class="lead fs-4">Ayúdanos a mejorar compartiendo tus ideas, experiencias y sugerencias sobre accesibilidad web. Tu aporte es valioso para crear un internet más inclusivo.</p>
+            </div>
+        </div>
+
+        <!-- Formulario de sugerencias -->
+        <section class="mb-5 fade-in">
+            <div class="card border-0 shadow-lg">
+                <div class="card-header bg-primary text-white">
+                    <h2 class="h4 mb-0"><i class="fas fa-edit me-2"></i> Formulario de Sugerencias</h2>
+                </div>
+                <div class="card-body p-4 p-md-5">
+                    <p class="text-muted mb-4">Completa este formulario para enviarnos tus sugerencias, reportar problemas o compartir nuevas ideas sobre accesibilidad web.</p>
+                    
+                    <form id="sugerenciasForm" class="needs-validation" novalidate>
+                        <!-- Fila 1: Nombre y Email -->
+                        <div class="row mb-4">
+                            <div class="col-md-6 mb-3 mb-md-0">
+                                <label for="nombre" class="form-label fw-bold">
+                                    <i class="fas fa-user text-primary me-1"></i> Nombre completo:
+                                </label>
+                                <input type="text" class="form-control" id="nombre" required 
+                                       placeholder="Tu nombre completo">
+                                <div class="invalid-feedback">
+                                    Por favor, ingresa tu nombre completo.
+                                </div>
+                                <div class="form-text">Este campo es obligatorio</div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <label for="email" class="form-label fw-bold">
+                                    <i class="fas fa-envelope text-primary me-1"></i> Correo electrónico:
+                                </label>
+                                <input type="email" class="form-control" id="email" required 
+                                       placeholder="ejemplo@email.com">
+                                <div class="invalid-feedback">
+                                    Por favor, ingresa un correo electrónico válido.
+                                </div>
+                                <div class="form-text">Usaremos este correo para contactarte</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Fila 2: Tipo de usuario y sugerencia -->
+                        <div class="row mb-4">
+                            <div class="col-md-6 mb-3 mb-md-0">
+                                <label for="tipoUsuario" class="form-label fw-bold">
+                                    <i class="fas fa-users text-primary me-1"></i> Tipo de usuario:
+                                </label>
+                                <select class="form-select" id="tipoUsuario">
+                                    <option value="" selected>Selecciona una opción</option>
+                                    <option value="desarrollador">Desarrollador web</option>
+                                    <option value="disenador">Diseñador UX/UI</option>
+                                    <option value="usuario">Usuario con discapacidad</option>
+                                    <option value="general">Usuario general</option>
+                                    <option value="educador">Educador o investigador</option>
+                                    <option value="empresa">Representante de empresa</option>
+                                </select>
+                                <div class="form-text">Nos ayuda a entender mejor tu perspectiva</div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <label for="tipoSugerencia" class="form-label fw-bold">
+                                    <i class="fas fa-lightbulb text-primary me-1"></i> Tipo de sugerencia:
+                                </label>
+                                <select class="form-select" id="tipoSugerencia" required>
+                                    <option value="" selected>Selecciona una opción</option>
+                                    <option value="mejora">Mejora de sitio web</option>
+                                    <option value="problema">Reportar problema de accesibilidad</option>
+                                    <option value="idea">Nueva idea o funcionalidad</option>
+                                    <option value="contenido">Sugerencia de contenido</option>
+                                    <option value="recurso">Sugerencia de recurso o herramienta</option>
+                                    <option value="otro">Otro tipo de sugerencia</option>
+                                </select>
+                                <div class="invalid-feedback">
+                                    Por favor, selecciona un tipo de sugerencia.
+                                </div>
+                                <div class="form-text">Este campo es obligatorio</div>
+                            </div>
+                        </div>
+                        
+                        <!-- URL del sitio web -->
+                        <div class="mb-4">
+                            <label for="sitioWeb" class="form-label fw-bold">
+                                <i class="fas fa-globe text-primary me-1"></i> URL del sitio web (opcional):
+                            </label>
+                            <input type="url" class="form-control" id="sitioWeb" 
+                                   placeholder="https://ejemplo.com">
+                            <div class="form-text">Si tu sugerencia está relacionada con un sitio web específico</div>
+                        </div>
+                        
+                        <!-- Mensaje -->
+                        <div class="mb-4">
+                            <label for="mensaje" class="form-label fw-bold">
+                                <i class="fas fa-comment-dots text-primary me-1"></i> Tu sugerencia:
+                            </label>
+                            <textarea class="form-control" id="mensaje" rows="5" required 
+                                      placeholder="Describe tu sugerencia en detalle. Sé específico sobre qué quieres mejorar, qué problema encontraste o qué idea tienes..."></textarea>
+                            <div class="invalid-feedback">
+                                Por favor, describe tu sugerencia.
+                            </div>
+                            <div class="form-text">Describe claramente tu sugerencia, problema o idea. Este campo es obligatorio.</div>
+                        </div>
+                        
+                        <!-- Fila 3: Prioridad y experiencia -->
+                        <div class="row mb-4">
+                            <div class="col-md-6 mb-3 mb-md-0">
+                                <label for="prioridad" class="form-label fw-bold">
+                                    <i class="fas fa-flag text-primary me-1"></i> Prioridad:
+                                </label>
+                                <select class="form-select" id="prioridad">
+                                    <option value="baja">Baja - Mejora general</option>
+                                    <option value="media" selected>Media - Sugerencia importante</option>
+                                    <option value="alta">Alta - Problema crítico</option>
+                                </select>
+                                <div class="form-text">¿Qué tan urgente es tu sugerencia?</div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <label for="experiencia" class="form-label fw-bold">
+                                    <i class="fas fa-star text-primary me-1"></i> Tu experiencia:
+                                </label>
+                                <select class="form-select" id="experiencia">
+                                    <option value="" selected>Selecciona una opción</option>
+                                    <option value="principiante">Principiante en accesibilidad</option>
+                                    <option value="intermedio">Conocimiento intermedio</option>
+                                    <option value="avanzado">Experto en accesibilidad</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <!-- Contacto preferido -->
+                        <div class="mb-4">
+                            <label class="form-label fw-bold">
+                                <i class="fas fa-phone-alt text-primary me-1"></i> ¿Cómo prefieres que te contactemos?
+                            </label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="contactoEmail" checked>
+                                <label class="form-check-label" for="contactoEmail">
+                                    <i class="fas fa-envelope me-1"></i> Correo electrónico
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="contactoTelefono">
+                                <label class="form-check-label" for="contactoTelefono">
+                                    <i class="fas fa-phone me-1"></i> Teléfono
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="contactoNinguno">
+                                <label class="form-check-label" for="contactoNinguno">
+                                    <i class="fas fa-times-circle me-1"></i> No es necesario contactarme
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- Boletín y términos -->
+                        <div class="mb-4">
+                            <div class="form-check mb-3">
+                                <input class="form-check-input" type="checkbox" id="boletin">
+                                <label class="form-check-label fw-bold" for="boletin">
+                                    <i class="fas fa-newspaper text-primary me-1"></i> Suscribirme al boletín sobre accesibilidad web
+                                </label>
+                                <div class="form-text">Recibirás actualizaciones, noticias y recursos sobre accesibilidad mensualmente.</div>
+                            </div>
+                            
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="terminos" required>
+                                <label class="form-check-label fw-bold" for="terminos">
+                                    <i class="fas fa-file-signature text-primary me-1"></i> Acepto los términos y condiciones de privacidad
+                                </label>
+                                <div class="invalid-feedback">
+                                    Debes aceptar los términos y condiciones para enviar tu sugerencia.
+                                </div>
+                                <div class="form-text">Tus datos serán tratados de forma confidencial y solo serán usados para responder tu sugerencia.</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Botones de acción -->
+                        <div class="d-flex flex-column flex-md-row gap-3 mt-5">
+                            <button type="submit" class="btn btn-success btn-lg flex-fill">
+                                <i class="fas fa-paper-plane me-2"></i> Enviar Sugerencia
+                            </button>
+                            <button type="reset" class="btn btn-secondary btn-lg flex-fill">
+                                <i class="fas fa-eraser me-2"></i> Limpiar Formulario
+                            </button>
+                            <button type="button" class="btn btn-outline-primary btn-lg flex-fill" onclick="window.location.href='index.html'">
+                                <i class="fas fa-home me-2"></i> Volver al Inicio
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tipos de sugerencias -->
+        <section class="mb-5 fade-in">
+            <h2 class="border-bottom pb-3 mb-4 text-center"><i class="fas fa-lightbulb text-primary me-2"></i> Tipos de Sugerencias que Aceptamos</h2>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-danger border-2">
+                        <div class="card-header bg-danger text-white">
+                            <h3 class="h5 mb-0"><i class="fas fa-bug me-2"></i> Reportar Problemas</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Si encuentras barreras de accesibilidad en algún sitio web, cuéntanos:</p>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-circle text-danger me-2" style="font-size: 0.5rem;"></i>
+                                    Problemas de navegación con teclado
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-circle text-danger me-2" style="font-size: 0.5rem;"></i>
+                                    Falta de texto alternativo en imágenes
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-circle text-danger me-2" style="font-size: 0.5rem;"></i>
+                                    Contraste de color insuficiente
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-circle text-danger me-2" style="font-size: 0.5rem;"></i>
+                                    Videos sin subtítulos
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-circle text-danger me-2" style="font-size: 0.5rem;"></i>
+                                    Formularios inaccesibles
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card h-100 border-success border-2">
+                        <div class="card-header bg-success text-white">
+                            <h3 class="h5 mb-0"><i class="fas fa-rocket me-2"></i> Ideas de Mejora</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Comparte tus ideas para mejorar la accesibilidad web:</p>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-circle text-success me-2" style="font-size: 0.5rem;"></i>
+                                    Nuevas herramientas o recursos
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-circle text-success me-2" style="font-size: 0.5rem;"></i>
+                                    Mejoras en nuestro sitio web
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-circle text-success me-2" style="font-size: 0.5rem;"></i>
+                                    Temas para futuros artículos
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-circle text-success me-2" style="font-size: 0.5rem;"></i>
+                                    Colaboraciones o proyectos
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-circle text-success me-2" style="font-size: 0.5rem;"></i>
+                                    Funcionalidades que te gustaría ver
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card h-100 border-warning border-2">
+                        <div class="card-header bg-warning text-white">
+                            <h3 class="h5 mb-0"><i class="fas fa-share-alt me-2"></i> Compartir Experiencias</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Tu experiencia personal es valiosa:</p>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-circle text-warning me-2" style="font-size: 0.5rem;"></i>
+                                    Historias de éxito en accesibilidad
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-circle text-warning me-2" style="font-size: 0.5rem;"></i>
+                                    Desafíos que has enfrentado
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-circle text-warning me-2" style="font-size: 0.5rem;"></i>
+                                    Soluciones creativas que has implementado
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-circle text-warning me-2" style="font-size: 0.5rem;"></i>
+                                    Consejos para otros desarrolladores
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-circle text-warning me-2" style="font-size: 0.5rem;"></i>
+                                    Experiencias como usuario con discapacidad
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proceso de sugerencias -->
+        <section class="fade-in">
+            <h2 class="border-bottom pb-3 mb-4 text-center"><i class="fas fa-cogs text-primary me-2"></i> ¿Qué pasa con tu sugerencia?</h2>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 col-xl">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <div class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <span class="fs-4 fw-bold">1</span>
+                            </div>
+                            <h3 class="h5 fw-bold">Recepción</h3>
+                            <p class="card-text">Recibimos tu sugerencia y te enviamos un correo de confirmación.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 col-xl">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <div class="rounded-circle bg-success text-white d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <span class="fs-4 fw-bold">2</span>
+                            </div>
+                            <h3 class="h5 fw-bold">Revisión</h3>
+                            <p class="card-text">Nuestro equipo revisa tu sugerencia en un plazo de 3-5 días hábiles.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 col-xl">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <div class="rounded-circle bg-warning text-white d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <span class="fs-4 fw-bold">3</span>
+                            </div>
+                            <h3 class="h5 fw-bold">Evaluación</h3>
+                            <p class="card-text">Evaluamos la viabilidad y el impacto de tu sugerencia.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 col-xl">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <div class="rounded-circle bg-danger text-white d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <span class="fs-4 fw-bold">4</span>
+                            </div>
+                            <h3 class="h5 fw-bold">Respuesta</h3>
+                            <p class="card-text">Te respondemos con nuestros comentarios o preguntas adicionales.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 col-xl">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <div class="rounded-circle bg-info text-white d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <span class="fs-4 fw-bold">5</span>
+                            </div>
+                            <h3 class="h5 fw-bold">Implementación</h3>
+                            <p class="card-text">Si es aprobada, trabajamos en implementar tu sugerencia.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="mb-3"><i class="fas fa-sitemap me-2"></i> Navegación</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="index.html" class="text-white-50 text-decoration-none d-flex align-items-center">
+                                <i class="fas fa-chevron-right me-2"></i> Inicio
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="que-es.html" class="text-white-50 text-decoration-none d-flex align-items-center">
+                                <i class="fas fa-chevron-right me-2"></i> ¿Qué es la Accesibilidad Web?
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="importancia.html" class="text-white-50 text-decoration-none d-flex align-items-center">
+                                <i class="fas fa-chevron-right me-2"></i> Importancia
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="practicas.html" class="text-white-50 text-decoration-none d-flex align-items-center">
+                                <i class="fas fa-chevron-right me-2"></i> Buenas Prácticas
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="sugerencias.html" class="text-white-50 text-decoration-none d-flex align-items-center">
+                                <i class="fas fa-chevron-right me-2"></i> Enviar Sugerencias
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-4">
+                    <h5 class="mb-3"><i class="fas fa-info-circle me-2"></i> Información</h5>
+                    <p class="text-white-50">Este es un proyecto educativo dedicado a promover la accesibilidad web y crear conciencia sobre la importancia del diseño inclusivo.</p>
+                    <p class="text-white-50">Seguimos las pautas WCAG 2.1 para garantizar la máxima accesibilidad.</p>
+                </div>
+                
+                <div class="col-md-4">
+                    <h5 class="mb-3"><i class="fas fa-share-alt me-2"></i> Comparte</h5>
+                    <p class="text-white-50 mb-3">Ayúdanos a difundir la importancia de la accesibilidad web compartiendo este sitio.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white fs-5" aria-label="Compartir en Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-white fs-5" aria-label="Compartir en Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="text-white fs-5" aria-label="Compartir en LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4 opacity-25">
+            
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 Accesibilidad Web - Diseño para Todos | Proyecto Educativo</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="#main-content" class="text-white-50 text-decoration-none">
+                        <i class="fas fa-arrow-up me-1"></i> Volver al inicio
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JavaScript personalizado -->
+    <script src="theme.js"></script>
+    
+    <!-- Script para validación del formulario -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Validación de formulario
+            const form = document.getElementById('sugerenciasForm');
+            
+            form.addEventListener('submit', function(event) {
+                if (!form.checkValidity()) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                }
+                
+                form.classList.add('was-validated');
+                
+                // Si el formulario es válido, mostrar mensaje de éxito
+                if (form.checkValidity()) {
+                    event.preventDefault(); // Prevenir envío real para demostración
+                    
+                    // Mostrar alerta de éxito
+                    const alertHTML = `
+                        <div class="alert alert-success alert-dismissible fade show mt-4" role="alert">
+                            <h4 class="alert-heading"><i class="fas fa-check-circle me-2"></i> ¡Sugerencia enviada con éxito!</h4>
+                            <p>Gracias por tu aporte. Hemos recibido tu sugerencia y te contactaremos pronto.</p>
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    `;
+                    
+                    form.insertAdjacentHTML('afterend', alertHTML);
+                    
+                    // Opcional: Limpiar el formulario después de 3 segundos
+                    setTimeout(() => {
+                        form.reset();
+                        form.classList.remove('was-validated');
+                    }, 3000);
+                }
+            }, false);
+        });
+    </script>
+    
+    <!-- Estilos adicionales inline -->
+    <style>
+        .form-control:focus, .form-select:focus {
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 0.25rem rgba(52, 152, 219, 0.25);
+        }
+        
+        .form-check-input:focus {
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 0.25rem rgba(52, 152, 219, 0.25);
+        }
+        
+        .form-check-input:checked {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+        
+        .border-2 {
+            border-width: 2px !important;
+        }
+        
+        @media (max-width: 768px) {
+            .card-body {
+                padding: 2rem !important;
+            }
+            
+            .btn-lg {
+                padding: 0.75rem 1rem;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</body>
+</html>

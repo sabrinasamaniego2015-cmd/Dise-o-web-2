@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buenas Prácticas - Accesibilidad Web</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="styles-bootstrap.css">
+</head>
+<body>
+    <!-- Enlace para saltar navegación -->
+    <a href="#main-content" class="visually-hidden-focusable">Saltar al contenido principal</a>
+    
+    <!-- Navbar de Bootstrap -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <i class="fas fa-universal-access me-2 fs-4"></i>
+                <span class="fw-bold">Accesibilidad Web</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center" href="index.html">
+                            <i class="fas fa-home me-1"></i> Inicio
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center" href="que-es.html">
+                            <i class="fas fa-question-circle me-1"></i> ¿Qué es?
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center" href="importancia.html">
+                            <i class="fas fa-chart-line me-1"></i> Importancia
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active d-flex align-items-center" href="practicas.html">
+                            <i class="fas fa-check-circle me-1"></i> Buenas Prácticas
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center" href="sugerencias.html">
+                            <i class="fas fa-comments me-1"></i> Sugerencias
+                        </a>
+                    </li>
+                </ul>
+                
+                <button id="themeToggle" class="btn btn-outline-light ms-lg-3" aria-label="Alternar tema">
+                    <i id="themeIcon" class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="container py-5">
+        <!-- Título principal -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h1 class="display-4 fw-bold text-primary mb-3">Buenas Prácticas de Accesibilidad Web</h1>
+                <p class="lead fs-4">Implementa estas prácticas esenciales para crear sitios web accesibles e inclusivos que sigan los estándares WCAG 2.1.</p>
+            </div>
+        </div>
+
+        <!-- Acordeón de prácticas esenciales -->
+        <section class="mb-5 fade-in">
+            <h2 class="border-bottom pb-3 mb-4"><i class="fas fa-star text-primary me-2"></i> Prácticas Esenciales</h2>
+            
+            <div class="accordion" id="practicasAccordion">
+                <!-- Práctica 1 -->
+                <div class="accordion-item border-0 shadow-sm mb-3">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#practica1">
+                            <i class="fas fa-image text-primary me-2"></i> Texto Alternativo para Imágenes
+                        </button>
+                    </h2>
+                    <div id="practica1" class="accordion-collapse collapse show" data-bs-parent="#practicasAccordion">
+                        <div class="accordion-body">
+                            <p>Proporciona descripciones concisas e informativas para todas las imágenes que transmiten contenido.</p>
+                            <div class="code-block mt-3">
+                                <p class="fw-bold mb-2">Ejemplo correcto:</p>
+                                <code>&lt;img src="grafico.jpg" alt="Gráfico de crecimiento de ventas mostrando un aumento del 25% en 2023"&gt;</code>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Práctica 2 -->
+                <div class="accordion-item border-0 shadow-sm mb-3">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#practica2">
+                            <i class="fas fa-palette text-success me-2"></i> Contraste de Color Adecuado
+                        </button>
+                    </h2>
+                    <div id="practica2" class="accordion-collapse collapse" data-bs-parent="#practicasAccordion">
+                        <div class="accordion-body">
+                            <p>Mantén contraste mínimo 4.5:1 para texto normal y 3:1 para texto grande (18px+).</p>
+                            <div class="alert alert-warning mt-3">
+                                <i class="fas fa-lightbulb me-2"></i>
+                                <strong>Tip:</strong> Usa herramientas como WebAIM Contrast Checker o Color Contrast Analyzer.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Práctica 3 -->
+                <div class="accordion-item border-0 shadow-sm">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#practica3">
+                            <i class="fas fa-keyboard text-warning me-2"></i> Navegación por Teclado
+                        </button>
+                    </h2>
+                    <div id="practica3" class="accordion-collapse collapse" data-bs-parent="#practicasAccordion">
+                        <div class="accordion-body">
+                            <p>Asegura navegación completa sin ratón usando las teclas Tab, Enter y Espacio.</p>
+                            <ul class="list-group list-group-flush mt-3">
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-check-circle text-success me-2"></i>
+                                    Indicadores de foco visibles y claros
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-check-circle text-success me-2"></i>
+                                    Orden lógico de tabulación
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-check-circle text-success me-2"></i>
+                                    Sin trampas de teclado
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-check-circle text-success me-2"></i>
+                                    Atajos de teclado opcionales
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Estructura semántica -->
+        <section class="mb-5 fade-in">
+            <h2 class="border-bottom pb-3 mb-4"><i class="fas fa-code text-primary me-2"></i> Estructura Semántica</h2>
+            
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-header bg-primary text-white">
+                            <h3 class="h5 mb-0"><i class="fas fa-code me-2"></i> HTML5 Semántico</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Utiliza elementos semánticos para mejorar la navegación con lectores de pantalla.</p>
+                            <div class="code-block mt-3">
+                                <pre><code>&lt;header&gt;
+  &lt;nav&gt;...&lt;/nav&gt;
+&lt;/header&gt;
+&lt;main&gt;
+  &lt;article&gt;
+    &lt;h1&gt;Título Principal&lt;/h1&gt;
+    &lt;section&gt;...&lt;/section&gt;
+  &lt;/article&gt;
+&lt;/main&gt;
+&lt;aside&gt;...&lt;/aside&gt;
+&lt;footer&gt;...&lt;/footer&gt;</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-header bg-success text-white">
+                            <h3 class="h5 mb-0"><i class="fas fa-heading me-2"></i> Encabezados Correctos</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex align-items-start">
+                                    <i class="fas fa-check text-success mt-1 me-2"></i>
+                                    <span>Usa <code>&lt;h1&gt;</code> solo una vez por página para el título principal</span>
+                                </li>
+                                <li class="list-group-item d-flex align-items-start">
+                                    <i class="fas fa-check text-success mt-1 me-2"></i>
+                                    <span>Sigue orden jerárquico (h1 → h2 → h3 → h4)</span>
+                                </li>
+                                <li class="list-group-item d-flex align-items-start">
+                                    <i class="fas fa-check text-success mt-1 me-2"></i>
+                                    <span>No saltes niveles de encabezado</span>
+                                </li>
+                                <li class="list-group-item d-flex align-items-start">
+                                    <i class="fas fa-times text-danger mt-1 me-2"></i>
+                                    <span>No uses encabezados solo por estilo visual</span>
+                                </li>
+                                <li class="list-group-item d-flex align-items-start">
+                                    <i class="fas fa-check text-success mt-1 me-2"></i>
+                                    <span>Los encabezados deben describir el contenido de la sección</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabla de formularios accesibles -->
+        <section class="mb-5 fade-in">
+            <h2 class="border-bottom pb-3 mb-4"><i class="fas fa-edit text-primary me-2"></i> Formularios Accesibles</h2>
+            
+            <div class="table-responsive">
+                <table class="table table-hover table-custom">
+                    <thead>
+                        <tr>
+                            <th scope="col" style="width: 15%">Elemento</th>
+                            <th scope="col" style="width: 50%">Práctica Correcta</th>
+                            <th scope="col" style="width: 35%">Ejemplo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><i class="fas fa-tag text-primary me-1"></i> <strong>Etiquetas</strong></td>
+                            <td>Asocia labels con inputs usando el atributo <code>for</code>. Todas las entradas deben tener una etiqueta descriptiva.</td>
+                            <td><code>&lt;label for="nombre"&gt;Nombre:&lt;/label&gt;<br>&lt;input type="text" id="nombre"&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-object-group text-success me-1"></i> <strong>Grupos</strong></td>
+                            <td>Usa <code>fieldset</code> y <code>legend</code> para agrupar controles relacionados como opciones de radio o checkbox.</td>
+                            <td><code>&lt;fieldset&gt;<br>&nbsp;&lt;legend&gt;Método de pago&lt;/legend&gt;<br>&nbsp;&lt;input type="radio" id="tarjeta"&gt;<br>&lt;/fieldset&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-exclamation-triangle text-warning me-1"></i> <strong>Validación</strong></td>
+                            <td>Proporciona mensajes de error claros, accesibles y que sugieran soluciones. Identifica campos obligatorios.</td>
+                            <td><code>&lt;input aria-invalid="true" aria-describedby="error1"&gt;<br>&lt;span id="error1"&gt;Campo requerido&lt;/span&gt;</code></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Lista de verificación -->
+        <section class="mb-5 fade-in">
+            <h2 class="border-bottom pb-3 mb-4"><i class="fas fa-clipboard-check text-primary me-2"></i> Lista de Verificación Rápida</h2>
+            
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="check1" checked disabled>
+                        <label class="form-check-label fw-bold" for="check1">
+                            <i class="fas fa-check-circle text-success me-1"></i>
+                            ¿Todas las imágenes tienen texto alternativo adecuado?
+                        </label>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="check2" checked disabled>
+                        <label class="form-check-label fw-bold" for="check2">
+                            <i class="fas fa-check-circle text-success me-1"></i>
+                            ¿El contraste de color es suficiente (4.5:1 mínimo)?
+                        </label>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="check3" checked disabled>
+                        <label class="form-check-label fw-bold" for="check3">
+                            <i class="fas fa-check-circle text-success me-1"></i>
+                            ¿Se puede navegar solo con teclado?
+                        </label>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="check4" checked disabled>
+                        <label class="form-check-label fw-bold" for="check4">
+                            <i class="fas fa-check-circle text-success me-1"></i>
+                            ¿Los formularios tienen etiquetas asociadas?
+                        </label>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="check5" checked disabled>
+                        <label class="form-check-label fw-bold" for="check5">
+                            <i class="fas fa-check-circle text-success me-1"></i>
+                            ¿Los enlaces son descriptivos (no solo "clic aquí")?
+                        </label>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="check6" checked disabled>
+                        <label class="form-check-label fw-bold" for="check6">
+                            <i class="fas fa-check-circle text-success me-1"></i>
+                            ¿Los videos tienen subtítulos y transcripciones?
+                        </label>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="check7" checked disabled>
+                        <label class="form-check-label fw-bold" for="check7">
+                            <i class="fas fa-check-circle text-success me-1"></i>
+                            ¿La estructura de encabezados es lógica y jerárquica?
+                        </label>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="check8" checked disabled>
+                        <label class="form-check-label fw-bold" for="check8">
+                            <i class="fas fa-check-circle text-success me-1"></i>
+                            ¿El sitio es usable con zoom al 200%?
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Herramientas de evaluación -->
+        <section id="herramientas" class="fade-in">
+            <h2 class="border-bottom pb-3 mb-4"><i class="fas fa-tools text-primary me-2"></i> Herramientas de Evaluación</h2>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-circle icon-circle-primary mb-3">
+                                <i class="fas fa-wave-square fa-2x"></i>
+                            </div>
+                            <h3 class="h5 card-title fw-bold">WAVE</h3>
+                            <p class="card-text">Extensión de navegador para análisis visual de accesibilidad con reportes detallados.</p>
+                            <a href="https://wave.webaim.org/" target="_blank" class="btn btn-outline-primary mt-2">
+                                <i class="fas fa-external-link-alt me-1"></i> Visitar WAVE
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-circle icon-circle-success mb-3">
+                                <i class="fas fa-lighthouse fa-2x"></i>
+                            </div>
+                            <h3 class="h5 card-title fw-bold">Lighthouse</h3>
+                            <p class="card-text">Auditoría integrada en Chrome DevTools para accesibilidad, rendimiento y SEO.</p>
+                            <a href="https://developers.google.com/web/tools/lighthouse" target="_blank" class="btn btn-outline-success mt-2">
+                                <i class="fas fa-external-link-alt me-1"></i> Ver Lighthouse
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-circle icon-circle-warning mb-3">
+                                <i class="fas fa-toolbox fa-2x"></i>
+                            </div>
+                            <h3 class="h5 card-title fw-bold">axe DevTools</h3>
+                            <p class="card-text">Análisis automatizado para desarrolladores con integración en entornos de desarrollo.</p>
+                            <a href="https://www.deque.com/axe/devtools/" target="_blank" class="btn btn-outline-warning mt-2">
+                                <i class="fas fa-external-link-alt me-1"></i> Ver axe
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-circle icon-circle-danger mb-3">
+                                <i class="fas fa-eye-dropper fa-2x"></i>
+                            </div>
+                            <h3 class="h5 card-title fw-bold">Color Contrast Analyzer</h3>
+                            <p class="card-text">Verificación de contraste de colores con simulaciones de diferentes tipos de daltonismo.</p>
+                            <a href="https://www.tpgi.com/color-contrast-checker/" target="_blank" class="btn btn-outline-danger mt-2">
+                                <i class="fas fa-external-link-alt me-1"></i> Ver herramienta
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-circle icon-circle-primary mb-3">
+                                <i class="fas fa-magic fa-2x"></i>
+                            </div>
+                            <h3 class="h5 card-title fw-bold">NVDA</h3>
+                            <p class="card-text">Lector de pantalla gratuito para probar la navegación con tecnología asistiva.</p>
+                            <a href="https://www.nvaccess.org/" target="_blank" class="btn btn-outline-primary mt-2">
+                                <i class="fas fa-external-link-alt me-1"></i> Descargar NVDA
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-circle icon-circle-success mb-3">
+                                <i class="fas fa-search fa-2x"></i>
+                            </div>
+                            <h3 class="h5 card-title fw-bold">HeadingsMap</h3>
+                            <p class="card-text">Extensión para visualizar y validar la estructura de encabezados de una página.</p>
+                            <a href="https://addons.mozilla.org/es/firefox/addon/headingsmap/" target="_blank" class="btn btn-outline-success mt-2">
+                                <i class="fas fa-external-link-alt me-1"></i> Ver HeadingsMap
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="sugerencias.html" class="btn btn-primary btn-lg px-5">
+                    <i class="fas fa-comments me-2"></i> Enviar sugerencia o duda
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="mb-3"><i class="fas fa-sitemap me-2"></i> Navegación</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="index.html" class="text-white-50 text-decoration-none d-flex align-items-center">
+                                <i class="fas fa-chevron-right me-2"></i> Inicio
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="que-es.html" class="text-white-50 text-decoration-none d-flex align-items-center">
+                                <i class="fas fa-chevron-right me-2"></i> ¿Qué es la Accesibilidad Web?
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="importancia.html" class="text-white-50 text-decoration-none d-flex align-items-center">
+                                <i class="fas fa-chevron-right me-2"></i> Importancia
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="practicas.html" class="text-white-50 text-decoration-none d-flex align-items-center">
+                                <i class="fas fa-chevron-right me-2"></i> Buenas Prácticas
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="sugerencias.html" class="text-white-50 text-decoration-none d-flex align-items-center">
+                                <i class="fas fa-chevron-right me-2"></i> Enviar Sugerencias
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-4">
+                    <h5 class="mb-3"><i class="fas fa-info-circle me-2"></i> Información</h5>
+                    <p class="text-white-50">Este es un proyecto educativo dedicado a promover la accesibilidad web y crear conciencia sobre la importancia del diseño inclusivo.</p>
+                    <p class="text-white-50">Seguimos las pautas WCAG 2.1 para garantizar la máxima accesibilidad.</p>
+                </div>
+                
+                <div class="col-md-4">
+                    <h5 class="mb-3"><i class="fas fa-share-alt me-2"></i> Comparte</h5>
+                    <p class="text-white-50 mb-3">Ayúdanos a difundir la importancia de la accesibilidad web compartiendo este sitio.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white fs-5" aria-label="Compartir en Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-white fs-5" aria-label="Compartir en Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="text-white fs-5" aria-label="Compartir en LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4 opacity-25">
+            
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 Accesibilidad Web - Diseño para Todos | Proyecto Educativo</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="#main-content" class="text-white-50 text-decoration-none">
+                        <i class="fas fa-arrow-up me-1"></i> Volver al inicio
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JavaScript personalizado -->
+    <script src="theme.js"></script>
+    
+    <!-- Estilos adicionales inline -->
+    <style>
+        .accordion-button:not(.collapsed) {
+            background-color: rgba(52, 152, 219, 0.1);
+            color: var(--primary-color);
+        }
+        
+        .accordion-button:focus {
+            box-shadow: 0 0 0 0.25rem rgba(52, 152, 219, 0.25);
+        }
+        
+        pre {
+            margin: 0;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+        
+        .form-check-input:checked {
+            background-color: var(--success-color);
+            border-color: var(--success-color);
+        }
+        
+        .form-check-input:focus {
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 0.25rem rgba(52, 152, 219, 0.25);
+        }
+    </style>
+</body>
+</html>

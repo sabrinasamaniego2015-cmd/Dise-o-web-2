@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Accesibilidad Web</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="styles-bootstrap.css">
+</head>
+<body>
+    <!-- Enlace para saltar navegación -->
+    <a href="#main-content" class="visually-hidden-focusable">Saltar al contenido principal</a>
+    
+    <!-- Navbar de Bootstrap -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <i class="fas fa-universal-access me-2 fs-4"></i>
+                <span class="fw-bold">Accesibilidad Web</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active d-flex align-items-center" href="index.html">
+                            <i class="fas fa-home me-1"></i> Inicio
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center" href="que-es.html">
+                            <i class="fas fa-question-circle me-1"></i> ¿Qué es?
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center" href="importancia.html">
+                            <i class="fas fa-chart-line me-1"></i> Importancia
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center" href="practicas.html">
+                            <i class="fas fa-check-circle me-1"></i> Buenas Prácticas
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center" href="sugerencias.html">
+                            <i class="fas fa-comments me-1"></i> Sugerencias
+                        </a>
+                    </li>
+                </ul>
+                
+                <button id="themeToggle" class="btn btn-outline-light ms-lg-3" aria-label="Alternar tema">
+                    <i id="themeIcon" class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="container py-5">
+        <!-- Hero Section -->
+        <section class="hero-section bg-gradient-primary text-white rounded-3 p-5 mb-5 shadow">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-3">Accesibilidad Web: Diseño para Todos</h1>
+                    <p class="lead mb-4">Creando experiencias digitales inclusivas para todas las personas, sin importar sus capacidades o circunstancias.</p>
+                    <a href="que-es.html" class="btn btn-light btn-lg fw-bold">
+                        <i class="fas fa-info-circle me-2"></i> Aprender Más
+                    </a>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <i class="fas fa-universal-access display-1 opacity-75"></i>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Sección de bienvenida -->
+        <section class="mb-5">
+            <h2 class="border-bottom pb-3 mb-4">Bienvenido al Sitio sobre Accesibilidad Web</h2>
+            
+            <div class="row align-items-center mb-4">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <img src="imagenes/imagen1.webp" class="img-fluid rounded shadow" alt="Diversas personas usando diferentes dispositivos para acceder a contenido web de manera inclusiva">
+                </div>
+                <div class="col-md-6">
+                    <p class="fs-5">Este sitio está dedicado a promover la accesibilidad web y crear conciencia sobre la importancia de diseñar para todos. La accesibilidad en la web asegura que el contenido digital esté disponible para todas las personas, incluyendo a aquellas que tienen discapacidades.</p>
+                </div>
+            </div>
+            
+            <!-- Cards de características -->
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-wrapper bg-primary bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 70px; height: 70px;">
+                                <i class="fas fa-search fa-2x text-primary"></i>
+                            </div>
+                            <h3 class="h5 card-title fw-bold">¿Qué encontrarás aquí?</h3>
+                            <p class="card-text">Información completa sobre accesibilidad web, su importancia y cómo implementarla de manera efectiva.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-wrapper bg-success bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 70px; height: 70px;">
+                                <i class="fas fa-users fa-2x text-success"></i>
+                            </div>
+                            <h3 class="h5 card-title fw-bold">Para quién es este sitio</h3>
+                            <p class="card-text">Para desarrolladores, diseñadores, creadores de contenido y cualquier persona interesada en crear web inclusivas.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-wrapper bg-warning bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 70px; height: 70px;">
+                                <i class="fas fa-bullseye fa-2x text-warning"></i>
+                            </div>
+                            <h3 class="h5 card-title fw-bold">Nuestro objetivo</h3>
+                            <p class="card-text">Promover un internet accesible para todas las personas sin excepciones, siguiendo estándares WCAG.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recursos destacados -->
+        <section class="mb-5">
+            <h2 class="border-bottom pb-3 mb-4">Recursos Destacados</h2>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-primary border-2">
+                        <div class="card-header bg-primary text-white">
+                            <h3 class="h5 mb-0"><i class="fas fa-video me-2"></i> Videos Explicativos</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Aprende mediante contenido multimedia sobre los principios de accesibilidad web.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0">
+                            <a href="que-es.html" class="btn btn-outline-primary w-100">
+                                <i class="fas fa-play-circle me-1"></i> Ver Videos
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card h-100 border-success border-2">
+                        <div class="card-header bg-success text-white">
+                            <h3 class="h5 mb-0"><i class="fas fa-check-double me-2"></i> Listas de Verificación</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Guías prácticas para evaluar y mejorar la accesibilidad de tus proyectos web.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0">
+                            <a href="practicas.html" class="btn btn-outline-success w-100">
+                                <i class="fas fa-list-check me-1"></i> Ver Prácticas
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card h-100 border-warning border-2">
+                        <div class="card-header bg-warning text-white">
+                            <h3 class="h5 mb-0"><i class="fas fa-tools me-2"></i> Herramientas</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Recursos y herramientas gratuitas para implementar accesibilidad en tus sitios web.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0">
+                            <a href="practicas.html#herramientas" class="btn btn-outline-warning w-100">
+                                <i class="fas fa-wrench me-1"></i> Explorar Herramientas
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="mb-3"><i class="fas fa-sitemap me-2"></i> Navegación</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="index.html" class="text-white-50 text-decoration-none d-flex align-items-center">
+                                <i class="fas fa-chevron-right me-2"></i> Inicio
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="que-es.html" class="text-white-50 text-decoration-none d-flex align-items-center">
+                                <i class="fas fa-chevron-right me-2"></i> ¿Qué es la Accesibilidad Web?
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="importancia.html" class="text-white-50 text-decoration-none d-flex align-items-center">
+                                <i class="fas fa-chevron-right me-2"></i> Importancia
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="practicas.html" class="text-white-50 text-decoration-none d-flex align-items-center">
+                                <i class="fas fa-chevron-right me-2"></i> Buenas Prácticas
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="sugerencias.html" class="text-white-50 text-decoration-none d-flex align-items-center">
+                                <i class="fas fa-chevron-right me-2"></i> Enviar Sugerencias
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-4">
+                    <h5 class="mb-3"><i class="fas fa-info-circle me-2"></i> Información</h5>
+                    <p class="text-white-50">Este es un proyecto educativo dedicado a promover la accesibilidad web y crear conciencia sobre la importancia del diseño inclusivo.</p>
+                    <p class="text-white-50">Seguimos las pautas WCAG 2.1 para garantizar la máxima accesibilidad.</p>
+                </div>
+                
+                <div class="col-md-4">
+                    <h5 class="mb-3"><i class="fas fa-share-alt me-2"></i> Comparte</h5>
+                    <p class="text-white-50 mb-3">Ayúdanos a difundir la importancia de la accesibilidad web compartiendo este sitio.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white fs-5" aria-label="Compartir en Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-white fs-5" aria-label="Compartir en Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="text-white fs-5" aria-label="Compartir en LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4 opacity-25">
+            
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 Accesibilidad Web - Diseño para Todos | Proyecto Educativo</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="#main-content" class="text-white-50 text-decoration-none">
+                        <i class="fas fa-arrow-up me-1"></i> Volver al inicio
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JavaScript personalizado -->
+    <script src="theme.js"></script>
+    
+    <!-- Estilos adicionales inline para funcionalidades específicas -->
+    <style>
+        .bg-gradient-primary {
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%) !important;
+        }
+        
+        .hover-lift {
+            transition: transform 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+        }
+        
+        .icon-wrapper {
+            transition: all 0.3s ease;
+        }
+        
+        .card:hover .icon-wrapper {
+            transform: scale(1.1);
+        }
+        
+        .border-2 {
+            border-width: 2px !important;
+        }
+    </style>
+</body>
+</html>
